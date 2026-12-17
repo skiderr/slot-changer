@@ -12,7 +12,7 @@ local player = Players.LocalPlayer
 
 --// Settings (easy to edit)
 local KEY = Enum.KeyCode.Four          -- Slot 4
-local DEFAULT_DELAY = 0.05             -- Very fast (lower = faster)
+local DEFAULT_DELAY = 0.20             -- Very fast (lower = faster)
 
 --// State
 local isEnabled = false
